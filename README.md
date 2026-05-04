@@ -104,14 +104,3 @@ El proyecto aplica el paradigma **POO** con las siguientes clases:
 - **🧩 Composición**: `MainWindow` contiene instancias de `GrammarEngine`, `ASTBuilder` y `TreeCanvas`
 - **🔄 Polimorfismo**: `TreeCanvas` dibuja tanto árboles NLTK como AST con el mismo método de renderizado
 
----
-
-## 🎮 Gramáticas de Ejemplo Incluidas
-
-La aplicación viene con 3 gramáticas precargadas:
-
-| # | 📝 Gramática | 🎯 Expresión de prueba |
-|:---:|:---|:---|
-| 1 | Oraciones en inglés | `the dog saw a cat` |
-| 2 | Expresiones aritméticas | `a + b * c` |
-| 3 | Expresiones simples | `a a b b` |
