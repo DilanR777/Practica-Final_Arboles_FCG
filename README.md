@@ -35,6 +35,16 @@
 
 ---
 
+## 🎥 Demostración (Video)
+
+A continuación, se presenta un video de demostración del funcionamiento de la aplicación:
+
+<video src="Demostracion%20Practica%20Final.mp4" width="100%" controls>
+  Tu navegador no soporta el elemento de video.
+</video>
+
+---
+
 ## 📖 Descripción
 
 Aplicación con interfaz gráfica que permite:
